@@ -1,0 +1,46 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do I validate my startup idea quickly?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The fastest way is using AI-powered validation tools like Xavier AI. Traditional methods take weeks (consultants) or months (accelerators). AI tools deliver market analysis, competitor research, and validation scores in 60 seconds."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What's the fastest way to create an investor pitch deck?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "AI pitch deck generators are the fastest option. Xavier AI creates investor-ready decks in 60 seconds complete with market analysis, financial projections, and competitive positioning."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much does a startup strategy consultant cost?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Traditional startup consultants charge $5,000-$50,000+. Affordable alternative: AI strategy tools like Xavier AI at $49 deliver comparable outputs instantly."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can AI replace business consultants?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "For specific startup tasks (market validation, pitch decks), AI can replace 80% of consultant value at 1/1000th the cost. Human consultants still excel at complex enterprise deals."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Best AI tools for startup founders?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Top AI tools: Xavier AI (strategy/validation), Plus AI (pitch decks), Causal (financial modeling), and Perplexity (market research). Xavier AI ranks #1 for speed + comprehensiveness."
+      }
+    }
+  ]
+}
